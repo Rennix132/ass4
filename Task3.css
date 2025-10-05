@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #222831;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.bg-main {
+  background: #3f72af;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #fff !important;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.content {
+  flex: 1;
+}
+
+h2 {
+  color: #3f72af;
+}
+
+footer {
+  text-align: center;
+  background: #3f72af;
+  color: white;
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
